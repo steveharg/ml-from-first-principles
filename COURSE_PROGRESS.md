@@ -1,0 +1,1 @@
+# Completed exercises, outstanding topics and exact stopping point
